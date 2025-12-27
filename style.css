@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Tiêu đề chính căn giữa */
+h1 {
+    color: darkred;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Menu: dùng flex để căn giữa và giãn đều */
+nav {
+    display: flex;
+    justify-content: center; /* căn giữa menu */
+    gap: 60px; /* khoảng cách giữa các menu item */
+    margin-bottom: 30px;
+}
+
+/* Link trong menu */
+nav a {
+    text-decoration: none;
+    color: blue;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 5px 5px 10px;  /* trên phải dưới trái */
+    transition: color 0.3s;
+    border-right: 2px solid #ccc;
+}
+
+nav a:last-child {
+    border-right: none;
+}
+
+
+nav a:hover {
+    color: darkred;
+}
+
+/* 3 ảnh to nằm ngang, đều nhau */
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;  /* khoảng cách giữa ảnh */
+}
+
+.image-row img {
+    width: 32%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.15);
+}
